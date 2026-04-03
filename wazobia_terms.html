@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Wazobia by ALMASS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
+            color: white;
+            transition: opacity 0.3s;
+        }
+
+        nav .logo:hover {
+            opacity: 0.8;
+        }
+
+        nav .logo img {
+            height: 40px;
+            width: auto;
+        }
+
+        nav .logo-text {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+
+        /* Main Content */
+        main {
+            padding: 3rem 2rem;
+            background: #f8f9ff;
+            min-height: calc(100vh - 200px);
+        }
+
+        .terms-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .effective-date {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .intro {
+            background: #f0f4ff;
+            padding: 1.5rem;
+            border-left: 4px solid #667eea;
+            margin-bottom: 2rem;
+            border-radius: 5px;
+        }
+
+        .intro p {
+            color: #555;
+            font-size: 1.05rem;
+        }
+
+        /* Section Styling */
+        .terms-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .terms-section h2 {
+            color: #667eea;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 0.5rem;
+        }
+
+        .terms-section h3 {
+            color: #764ba2;
+            font-size: 1.1rem;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .terms-section p {
+            color: #555;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .terms-section ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .terms-section li {
+            color: #555;
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 5px;
+        }
+
+        .highlight-box strong {
+            color: #856404;
+        }
+
+        .warning-box {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 5px;
+        }
+
+        .warning-box strong {
+            color: #721c24;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .contact-box h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .contact-box p {
+            color: white;
+            margin: 0.5rem 0;
+        }
+
+        .contact-box a {
+            color: white;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        .contact-box a:hover {
+            opacity: 0.9;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 0.5rem;
+            }
+
+            nav a {
+                font-size: 0.85rem;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            main {
+                padding: 2rem 1rem;
+            }
+
+            .terms-wrapper {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="wazobia_logo.png" alt="Wazobia Logo">
+                <span class="logo-text">Wazobia</span>
+            </a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Terms of Service</h1>
+            <p>Please read these terms carefully before using our service</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <div class="terms-wrapper">
+            <!-- Effective Date -->
+            <div class="effective-date">
+                📅 Effective Date: March 26, 2026
+            </div>
+
+            <!-- Introduction -->
+            <div class="intro">
+                <p>
+                    These Terms of Service ("Terms") govern your use of <strong>Wazobia by ALMASS</strong> ("Wazobia", "we", "our", or "us"). 
+                    By using the service, you agree to these Terms.
+                </p>
+            </div>
+
+            <!-- Section 1: About the Service -->
+            <div class="terms-section">
+                <h2>1. About the Service</h2>
+                <p>
+                    Wazobia is a messaging-based and AI-assisted platform that helps users submit product or service requests, 
+                    discover relevant vendors, and facilitate request forwarding and response coordination.
+                </p>
+            </div>
+
+            <!-- Section 2: Eligibility -->
+            <div class="terms-section">
+                <h2>2. Eligibility</h2>
+                <p>
+                    You may use the service only if you are legally able to enter into binding agreements under applicable law.
+                </p>
+            </div>
+
+            <!-- Section 3: User Responsibilities -->
+            <div class="terms-section">
+                <h2>3. User Responsibilities</h2>
+                <p>By using the service, you agree to:</p>
+                <ul>
+                    <li>Provide accurate and truthful information</li>
+                    <li>Use the platform lawfully and respectfully</li>
+                    <li>Avoid fraud, abuse, harassment, spam, or misleading conduct</li>
+                    <li>Avoid impersonating others</li>
+                    <li>Avoid submitting false vendor or customer information</li>
+                    <li>Comply with any additional instructions or policies we provide</li>
+                </ul>
+            </div>
+
+            <!-- Section 4: Vendor Listings and Matching -->
+            <div class="terms-section">
+                <h2>4. Vendor Listings and Matching</h2>
+                <p>
+                    Wazobia may present vendors based on request relevance, available information, and internal matching logic. 
+                    We do not guarantee that every listed vendor will accept a request, respond within a particular time, or fulfill 
+                    a request successfully.
+                </p>
+            </div>
+
+            <!-- Section 5: Vendor Acceptance and Transactions -->
+            <div class="terms-section">
+                <h2>5. Vendor Acceptance and Transactions</h2>
+                <p>
+                    When a customer selects a vendor, the request may be forwarded to that vendor for review. The vendor may accept, 
+                    reject, or request clarification.
+                </p>
+                <div class="highlight-box">
+                    <p>
+                        <strong>Important:</strong> Unless clearly stated otherwise, Wazobia acts as a coordination and facilitation 
+                        layer and is not automatically a direct party to the final sale, pricing decision, delivery arrangement, or 
+                        quality outcome between user and vendor.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section 6: No Guarantee of Availability or Outcome -->
+            <div class="terms-section">
+                <h2>6. No Guarantee of Availability or Outcome</h2>
+                <p>We do not guarantee:</p>
+                <ul>
+                    <li>Vendor availability</li>
+                    <li>Vendor response time</li>
+                    <li>Product or service quality</li>
+                    <li>Final pricing</li>
+                    <li>Delivery success</li>
+                    <li>Transaction completion</li>
+                </ul>
+                <p style="margin-top: 1rem; font-style: italic; color: #666;">
+                    We aim to support better coordination, not to perform miracles.
+                </p>
+            </div>
+
+            <!-- Section 7: Suspension or Termination -->
+            <div class="terms-section">
+                <h2>7. Suspension or Termination</h2>
+                <p>We may suspend, restrict, or terminate access to the service where necessary to:</p>
+                <ul>
+                    <li>Protect users</li>
+                    <li>Prevent fraud or abuse</li>
+                    <li>Investigate suspicious activity</li>
+                    <li>Enforce these Terms</li>
+                    <li>Comply with law or regulatory obligations</li>
+                </ul>
+            </div>
+
+            <!-- Section 8: Intellectual Property -->
+            <div class="terms-section">
+                <h2>8. Intellectual Property</h2>
+                <p>
+                    All platform branding, design, service logic, text, and related materials made available by Wazobia or 
+                    <strong>ALMASS DIGITAL INNOVATION HUB</strong> remain our property or the property of our licensors, unless 
+                    otherwise stated.
+                </p>
+                <p>
+                    Users may not copy, exploit, reverse engineer, or misuse any part of the service beyond ordinary lawful use.
+                </p>
+            </div>
+
+            <!-- Section 9: Privacy -->
+            <div class="terms-section">
+                <h2>9. Privacy</h2>
+                <p>
+                    Your use of the service is also governed by our <strong><a href="privacy.html" style="color: #667eea;">Privacy Policy</a></strong>. 
+                    Please review it to understand our practices regarding your personal information.
+                </p>
+            </div>
+
+            <!-- Section 10: Limitation of Liability -->
+            <div class="terms-section">
+                <h2>10. Limitation of Liability</h2>
+                <p>
+                    To the maximum extent permitted by law, Wazobia and <strong>ALMASS DIGITAL INNOVATION HUB</strong> shall not be 
+                    liable for indirect, incidental, special, consequential, or business losses arising from:
+                </p>
+                <ul>
+                    <li>Vendor conduct</li>
+                    <li>Customer conduct</li>
+                    <li>Failed transactions</li>
+                    <li>Inaccurate listings</li>
+                    <li>Delays in communication</li>
+                    <li>Service interruptions</li>
+                    <li>Third-party platform failures</li>
+                </ul>
+            </div>
+
+            <!-- Section 11: Indemnity -->
+            <div class="terms-section">
+                <h2>11. Indemnity</h2>
+                <p>
+                    You agree to indemnify and hold harmless Wazobia and <strong>ALMASS DIGITAL INNOVATION HUB</strong> from claims, 
+                    damages, liabilities, or expenses resulting from your misuse of the service, violation of these Terms, or 
+                    infringement of the rights of others.
+                </p>
+            </div>
+
+            <!-- Section 12: Changes to the Service or Terms -->
+            <div class="terms-section">
+                <h2>12. Changes to the Service or Terms</h2>
+                <p>
+                    We may update the service or these Terms from time to time. Continued use after changes means you accept the 
+                    updated Terms.
+                </p>
+            </div>
+
+            <!-- Section 13: Governing Law -->
+            <div class="terms-section">
+                <h2>13. Governing Law</h2>
+                <p>
+                    These Terms shall be governed by applicable laws of the relevant jurisdiction in which the service is operated, 
+                    unless otherwise required by law.
+                </p>
+            </div>
+
+            <!-- Contact Box -->
+            <div class="contact-box">
+                <h3>📧 Questions About Our Terms?</h3>
+                <p>If you have any questions about these Terms of Service, please contact us:</p>
+                <p><strong>Email:</strong> <a href="mailto:almasssventures01@gmail.com">almasssventures01@gmail.com</a></p>
+                <p style="margin-top: 1rem; font-size: 0.95rem;">We're here to clarify any concerns you may have.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Wazobia by ALMASS. All rights reserved.</p>
+        <p>Empowering vendors and customers through trusted digital commerce</p>
+    </footer>
+</body>
+</html>
