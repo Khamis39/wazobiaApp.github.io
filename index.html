@@ -36,9 +36,26 @@
         }
 
         nav .logo {
-            font-size: 1.8rem;
-            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
             color: white;
+            transition: opacity 0.3s;
+        }
+
+        nav .logo:hover {
+            opacity: 0.8;
+        }
+
+        nav .logo img {
+            height: 40px;
+            width: auto;
+        }
+
+        nav .logo-text {
+            font-size: 1.5rem;
+            font-weight: bold;
         }
 
         nav ul {
@@ -357,7 +374,10 @@
     <!-- Navigation -->
     <nav>
         <div class="container">
-            <div class="logo">Wazobia</div>
+            <a href="index.html" class="logo">
+                <img src="wazobia_logo.png" alt="Wazobia Logo">
+                <span class="logo-text">Wazobia</span>
+            </a>
             <ul>
                 <li><a href="#features">Features</a></li>
                 <li><a href="#serve">Who We Serve</a></li>
